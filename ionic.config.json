@@ -1,0 +1,7 @@
+{
+  "name": "Flashlight",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

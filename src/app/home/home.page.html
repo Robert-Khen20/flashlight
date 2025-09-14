@@ -1,0 +1,14 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Flashlight
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-button class="flash" shape ="round" (click) = "toggleFlashlight()">
+    <ion-icon name="flash-outline"></ion-icon>
+  </ion-button>
+  <canvas #starsCanvas></canvas>
+</ion-content>
